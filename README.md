@@ -4,7 +4,7 @@ Self-hosted multiplayer server for **ForgetForest v2.5.0**.
 Supports Windows and Linux (x64 / ARM64). Default port: **25210**.
 
 > ⚠️ This repository contains the **server only**.  
-> Game client is available on [GameJolt](https://gamejolt.com/games/forgetforest).  
+> Game client is available on [GameJolt](https://gamejolt.com/games/forest-of-oblivion/1086108).  
 > Mod Hub: <https://forgetforest.base44.app>
 
 ## Quick Start
